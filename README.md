@@ -118,6 +118,7 @@ This repository contains my LeetCode problem solutions.
 |  |
 | ------- |
 | [0012-integer-to-roman](https://github.com/keerthanaeetha-ux/leetcode-solutions/tree/master/0012-integer-to-roman) |
+| [0050-powx-n](https://github.com/keerthanaeetha-ux/leetcode-solutions/tree/master/0050-powx-n) |
 | [0067-add-binary](https://github.com/keerthanaeetha-ux/leetcode-solutions/tree/master/0067-add-binary) |
 | [0202-happy-number](https://github.com/keerthanaeetha-ux/leetcode-solutions/tree/master/0202-happy-number) |
 | [0258-add-digits](https://github.com/keerthanaeetha-ux/leetcode-solutions/tree/master/0258-add-digits) |
@@ -163,6 +164,7 @@ This repository contains my LeetCode problem solutions.
 ## Recursion
 |  |
 | ------- |
+| [0050-powx-n](https://github.com/keerthanaeetha-ux/leetcode-solutions/tree/master/0050-powx-n) |
 | [0203-remove-linked-list-elements](https://github.com/keerthanaeetha-ux/leetcode-solutions/tree/master/0203-remove-linked-list-elements) |
 ## Number Theory
 |  |
