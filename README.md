@@ -82,6 +82,7 @@ This repository contains my LeetCode problem solutions.
 | [0003-longest-substring-without-repeating-characters](https://github.com/keerthanaeetha-ux/leetcode-solutions/tree/master/0003-longest-substring-without-repeating-characters) |
 | [0012-integer-to-roman](https://github.com/keerthanaeetha-ux/leetcode-solutions/tree/master/0012-integer-to-roman) |
 | [0020-valid-parentheses](https://github.com/keerthanaeetha-ux/leetcode-solutions/tree/master/0020-valid-parentheses) |
+| [0022-generate-parentheses](https://github.com/keerthanaeetha-ux/leetcode-solutions/tree/master/0022-generate-parentheses) |
 | [0038-count-and-say](https://github.com/keerthanaeetha-ux/leetcode-solutions/tree/master/0038-count-and-say) |
 | [0067-add-binary](https://github.com/keerthanaeetha-ux/leetcode-solutions/tree/master/0067-add-binary) |
 | [0383-ransom-note](https://github.com/keerthanaeetha-ux/leetcode-solutions/tree/master/0383-ransom-note) |
@@ -100,6 +101,7 @@ This repository contains my LeetCode problem solutions.
 ## Dynamic Programming
 |  |
 | ------- |
+| [0022-generate-parentheses](https://github.com/keerthanaeetha-ux/leetcode-solutions/tree/master/0022-generate-parentheses) |
 | [0413-arithmetic-slices](https://github.com/keerthanaeetha-ux/leetcode-solutions/tree/master/0413-arithmetic-slices) |
 | [0907-sum-of-subarray-minimums](https://github.com/keerthanaeetha-ux/leetcode-solutions/tree/master/0907-sum-of-subarray-minimums) |
 ## Divide and Conquer
@@ -153,6 +155,7 @@ This repository contains my LeetCode problem solutions.
 |  |
 | ------- |
 | [0020-valid-parentheses](https://github.com/keerthanaeetha-ux/leetcode-solutions/tree/master/0020-valid-parentheses) |
+| [0022-generate-parentheses](https://github.com/keerthanaeetha-ux/leetcode-solutions/tree/master/0022-generate-parentheses) |
 ## Floyd's Cycle Finding Algorithm
 |  |
 | ------- |
@@ -187,4 +190,8 @@ This repository contains my LeetCode problem solutions.
 |  |
 | ------- |
 | [0128-longest-consecutive-sequence](https://github.com/keerthanaeetha-ux/leetcode-solutions/tree/master/0128-longest-consecutive-sequence) |
+## Backtracking
+|  |
+| ------- |
+| [0022-generate-parentheses](https://github.com/keerthanaeetha-ux/leetcode-solutions/tree/master/0022-generate-parentheses) |
 <!---LeetCode Topics End-->
